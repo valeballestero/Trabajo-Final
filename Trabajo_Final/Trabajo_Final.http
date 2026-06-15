@@ -1,0 +1,15 @@
+@HostAddress = http://localhost:5101
+
+
+GET {{HostAddress}}/api/Transactions
+Accept: application/json
+
+### Hacer una compra (POST)
+POST {{HostAddress}}/api/Transactions
+Content-Type: application/json
+
+{
+  "action": "purchase",
+  "cryptoCode": "btc",
+  "cryptoAmount": 0.05
+}

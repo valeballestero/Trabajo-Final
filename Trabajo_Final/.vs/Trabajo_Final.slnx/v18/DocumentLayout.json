@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|c:\\users\\valeb\\source\\repos\\trabajo_final\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|solutionrelative:models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|c:\\users\\valeb\\source\\repos\\trabajo_final\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|c:\\users\\valeb\\source\\repos\\trabajo_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|c:\\users\\valeb\\source\\repos\\trabajo_final\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|solutionrelative:controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|c:\\users\\valeb\\source\\repos\\trabajo_final\\migrations\\20260615042056_agregarcolumnaaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|solutionrelative:migrations\\20260615042056_agregarcolumnaaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|c:\\users\\valeb\\source\\repos\\trabajo_final\\trabajo_final.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{91236007-412C-7E9C-53DF-E7E5523232CE}|Trabajo_Final.csproj|solutionrelative:trabajo_final.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Trabajo_Final.http",
+              "DocumentMoniker": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Trabajo_Final.http",
+              "RelativeDocumentMoniker": "Trabajo_Final.http",
+              "ToolTip": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Trabajo_Final.http",
+              "RelativeToolTip": "Trabajo_Final.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-15T04:31:52.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260615042056_AgregarColumnaAction.cs",
+              "DocumentMoniker": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Migrations\\20260615042056_AgregarColumnaAction.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260615042056_AgregarColumnaAction.cs",
+              "ToolTip": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Migrations\\20260615042056_AgregarColumnaAction.cs",
+              "RelativeToolTip": "Migrations\\20260615042056_AgregarColumnaAction.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T04:20:56.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TransactionsController.cs",
+              "ToolTip": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T21:23:15.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T21:12:35.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T21:07:42.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\valeb\\source\\repos\\Trabajo_Final\\Models\\Transaction.cs",
+              "RelativeToolTip": "Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T21:02:18.544Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
